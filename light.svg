@@ -92,7 +92,7 @@
     <rect x="108" y="90" width="11" height="11" rx="2" ry="2" fill="#9BE9A8"/>
     <rect x="108" y="104" width="11" height="11" rx="2" ry="2" fill="#9BE9A8"/>
     <rect x="108" y="118" width="11" height="11" rx="2" ry="2" fill="#30A14E"/>
-    <rect x="122" y="34" width="11" height="11" rx="2" ry="2" fill="#40C463"/>
+    <rect x="122" y="34" width="11" height="11" rx="2" ry="2" fill="#30A14E"/>
     <rect x="122" y="48" width="11" height="11" rx="2" ry="2" fill="#40C463"/>
     <rect x="122" y="62" width="11" height="11" rx="2" ry="2" fill="#40C463"/>
     <rect x="122" y="76" width="11" height="11" rx="2" ry="2" fill="#9BE9A8"/>
@@ -198,7 +198,7 @@
     <rect x="318" y="104" width="11" height="11" rx="2" ry="2" fill="#9BE9A8"/>
     <rect x="318" y="118" width="11" height="11" rx="2" ry="2" fill="#216E39"/>
     <rect x="332" y="34" width="11" height="11" rx="2" ry="2" fill="#30A14E"/>
-    <rect x="332" y="48" width="11" height="11" rx="2" ry="2" fill="#9BE9A8"/>
+    <rect x="332" y="48" width="11" height="11" rx="2" ry="2" fill="#40C463"/>
     <rect x="332" y="62" width="11" height="11" rx="2" ry="2" fill="#30A14E"/>
     <rect x="332" y="76" width="11" height="11" rx="2" ry="2" fill="#216E39"/>
     <rect x="332" y="90" width="11" height="11" rx="2" ry="2" fill="#216E39"/>
@@ -309,7 +309,7 @@
     <rect x="542" y="90" width="11" height="11" rx="2" ry="2" fill="#216E39"/>
     <rect x="542" y="104" width="11" height="11" rx="2" ry="2" fill="#216E39"/>
     <rect x="542" y="118" width="11" height="11" rx="2" ry="2" fill="#216E39"/>
-    <rect x="556" y="34" width="11" height="11" rx="2" ry="2" fill="#9BE9A8"/>
+    <rect x="556" y="34" width="11" height="11" rx="2" ry="2" fill="#40C463"/>
     <rect x="556" y="48" width="11" height="11" rx="2" ry="2" fill="#40C463"/>
     <rect x="556" y="62" width="11" height="11" rx="2" ry="2" fill="#9BE9A8"/>
     <rect x="556" y="76" width="11" height="11" rx="2" ry="2" fill="#40C463"/>
@@ -409,6 +409,8 @@
     <rect x="738" y="118" width="11" height="11" rx="2" ry="2" fill="#9BE9A8"/>
     <rect x="752" y="34" width="11" height="11" rx="2" ry="2" fill="#9BE9A8"/>
     <rect x="752" y="48" width="11" height="11" rx="2" ry="2" fill="#9BE9A8"/>
+    <rect x="752" y="62" width="11" height="11" rx="2" ry="2" fill="#9BE9A8"/>
+    <rect x="752" y="76" width="11" height="11" rx="2" ry="2" fill="#EBEDF0"/>
   </g>
   <g>
     <circle cx="421.5" cy="67.5" r="9.35" fill="#0A66C2" opacity="0">
